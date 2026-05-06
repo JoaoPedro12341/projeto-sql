@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h2>Login</h2>
+
+<form method="post">
+    <input type="email" name="email" placeholder="Email" required><br><br>
+    <input type="password" name="password" placeholder="Senha" required><br><br>
+    <button type="submit">Login</button>
+</form>
+
+<p class="error">{{ error }}</p>
+
+<a href="/reg">Criar conta</a>
+
+{% endblock %}

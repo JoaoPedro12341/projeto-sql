@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h2>Criar Card</h2>
+
+    <form method="POST" action="/form_create">
+        <input type="text" name="title" placeholder="Título" required><br><br>
+        <input type="text" name="subtitle" placeholder="Subtítulo" required><br><br>
+        <textarea name="content" placeholder="Conteúdo" required></textarea><br><br>
+        <button type="submit">Salvar</button>
+    </form>
+{% endblock %}

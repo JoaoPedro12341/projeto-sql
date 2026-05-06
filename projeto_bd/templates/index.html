@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+    <h2>Seus cards</h2>
+
+    <a href="/create" class="btn">Criar novo card</a>
+    <br><br>
+
+        {% for card in cards %}
+            <div class="card">
+                <h3>{{ card.title }}</h3>
+                <p>{{ card.subtitle }}</p>
+                <a href="/cards/{{ card.id }}" class="btn">Ver mais</a>
+        
+            </div>
+        {% endfor %}
+  
+{% endblock %}
